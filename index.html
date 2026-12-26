@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Stock Sale Tax Checker</title>
+<meta name="description" content="Sold shares you got from your employer? See whether the broker's tax form would make you pay tax twice, and what to write on Form 8949.">
+<meta property="og:title" content="Is your stock sale being taxed twice?">
+<meta property="og:description" content="Checks the broker's tax form for RSUs, stock purchase plans and stock options.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314181f'/%3E%3Crect x='6' y='9' width='20' height='5' fill='%23fff'/%3E%3Crect x='6' y='18' width='20' height='5' fill='%23ffe066'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#result">Skip to the result</a>
+<header class="wrap top">
+  <p class="name">Stock Sale Tax Checker</p>
+  <h1>Is your stock sale being taxed twice?</h1>
+  <p class="lead">When you sell shares you got from your employer, the broker's tax form leaves out the part you already paid tax on as wages. Put in your numbers to see your real gain and what to write on Form 8949.</p>
+</header>
+
+<main class="wrap">
+  <noscript><p>This page needs JavaScript.</p></noscript>
+  <fieldset class="plans" id="plans"><legend>How did you get the shares?</legend></fieldset>
+  <div class="tool">
+    <form id="form" autocomplete="off" novalidate></form>
+    <section id="result" tabindex="-1" aria-label="Result"></section>
+  </div>
+  <section id="after" aria-label="What to do next"></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <h2>Why this happens</h2>
+      <p>For shares and options granted since 2014, IRS rules do not let brokers add the part taxed as pay to the cost they report. The form still looks complete, so it is easy to copy the wrong gain.</p>
+      <p>Rules: IRS Publication 525 (2025), the Instructions for Form 8949 (2025), the Instructions for Form 1099-B (2027) and section 423 of the tax code, read on December 26, 2026.</p>
+    </div>
+    <div>
+      <h2>What it does not cover</h2>
+      <p>Incentive stock options (ISOs), the alternative minimum tax, state tax and sales of shares from several dates at once. Enter each batch of shares separately.</p>
+      <p>This is general information and not tax advice. Your numbers stay on this device.</p>
+    </div>
+    <div>
+      <h2>About</h2>
+      <p>This project is part of Micheal Adeleke's portfolio. He has more than 11 years of experience in wealth management and banking, including company stock plans, and has passed the FINRA Securities Industry Essentials (SIE) exam.</p>
+    </div>
+  </div>
+</footer>
+<script src="rules.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
